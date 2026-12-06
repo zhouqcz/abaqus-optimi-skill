@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Abaqus heavy solver artifacts (NEVER commit binaries >50 MB)
+*.odb
+*.cae
+*.jnl
+*.rpy*
+*.res
+*.stt
+*.sim
+*.abq
+*.pac
+*.mdl
+*.sel
+*.prt
+*.com
+*.lck
+*.cid
+*.ipm
+*.log
+*.sta
+*.msg
+*.dat
+*.obj
+*.exp
+*.lib
+*.dll
+*.so
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
